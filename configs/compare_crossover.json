@@ -1,0 +1,11 @@
+{
+  "name": "racing-crossover",
+  "base": {"environment": "racing", "env": {"track": "hairpin"}, "ga": {"max_generations": 40}},
+  "seeds": [0, 1, 2],
+  "variants": {
+    "uniform": {"ga": {"crossover": "uniform"}},
+    "two_point": {"ga": {"crossover": "two_point"}},
+    "blend": {"ga": {"crossover": "blend"}},
+    "mutation_only": {"ga": {"crossover": "none"}}
+  }
+}

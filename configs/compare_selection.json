@@ -1,0 +1,10 @@
+{
+  "name": "maze-selection",
+  "base": {"environment": "maze", "ga": {"max_generations": 60}},
+  "seeds": [0, 1, 2, 3, 4],
+  "variants": {
+    "tournament": {"ga": {"selection": "tournament"}},
+    "roulette": {"ga": {"selection": "roulette"}},
+    "rank": {"ga": {"selection": "rank"}}
+  }
+}
